@@ -7,8 +7,8 @@
 <meta name="description" content="Practice incident command out loud. Study the scene, hear the dispatch, give your orders, and see how the incident answers.">
 <link rel="canonical" href="https://initialcommand.com/">
 <meta name="google-site-verification" content="xsV_BN2_s_vu2uRuLvJoSrNr111lSgAt1tk3mI-n8eY">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/BarlowCondensed-600.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/BarlowCondensed-700.woff2) format('woff2')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fonts/IBMPlexSans-Variable.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/IBMPlexMono-400.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/IBMPlexMono-500.woff2) format('woff2')}</style>
 <style>
 :root{--ink:#0B1218;--ink2:#131D26;--paper:#F2F4F6;--card:#fff;--line:#D6DCE2;--mut:#4A5B6D;--em:#C2410C;--em2:#FF8A5F;--steel:#4A5B6D;--ok:#2F7D5B;--d:'Barlow Condensed','Arial Narrow',sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}section{scroll-margin-top:72px}
@@ -73,12 +73,10 @@ form{display:flex;flex-wrap:wrap;gap:12px}form label{flex-basis:100%;font-weight
 input[type=email]{flex:1 1 220px;min-width:0;min-height:52px;padding:0 16px;font:inherit;border:2px solid var(--ink);background:#fff;border-radius:4px}
 #msg{flex-basis:100%;font-size:14px;color:var(--mut);min-height:22px}
 footer{background:var(--ink);color:#B7C3CF;padding:36px 0 calc(36px + env(safe-area-inset-bottom,0px));font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
-.sticky{display:none}
 @media (max-width:860px){
+ header{position:static}
  .hero .w,.join{grid-template-columns:1fr}.hero{padding-top:28px;padding-bottom:48px}.hero .w{gap:24px}.hero .facts{display:none}.sec{padding-top:60px;padding-bottom:60px}.hide-sm{display:none}form input{flex-basis:100%}form .cta{flex-basis:100%}
- .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(242,244,246,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));gap:10px;align-items:center;justify-content:flex-start}.sticky b{font:700 20px var(--d);text-transform:uppercase}.sticky .cta{min-height:48px}
- body{padding-bottom:84px}
-}
+ }
 .by{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.by .w{display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:center;padding-top:36px;padding-bottom:36px;max-width:820px}.by img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 35%;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--line)}.by p{margin:0}.by .who{font:600 13px var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--em);margin-bottom:6px}.by .q{font-size:18px;line-height:1.5}@media(max-width:560px){.by .w{grid-template-columns:72px 1fr;gap:16px}.by img{width:72px;height:72px}.by .q{font-size:16px}}
 .sim{position:absolute;left:8px;top:8px;z-index:2;font:600 10px var(--m);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(11,18,24,.72);padding:4px 8px;border-radius:3px;backdrop-filter:blur(4px)}.note{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--steel);border-radius:4px;font-size:14.5px;line-height:1.5;color:var(--mut);max-width:760px}.note b{color:var(--ink);font-weight:600}.note svg{flex:none;margin-top:2px}.legal{margin-top:18px;padding-top:18px;border-top:1px solid #243342;font-size:13px;line-height:1.6;color:#98A7B5;max-width:760px}.legal b{color:#C9D3DC;font-weight:600}
 
@@ -134,7 +132,7 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
    "name": "Does it replace department training or certification?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Initial Command is a practice tool. It does not replace department training or certification."
+    "text": "No. Initial Command is a practice tool."
    }
   },
   {
@@ -142,7 +140,7 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
    "name": "Is it connected to a fire agency?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Initial Command is not affiliated with any fire agency."
+    "text": "No. Initial Command is an independent product, built by a firefighter."
    }
   },
   {
@@ -182,7 +180,7 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 </script>
 </head><body>
 <a class="skip" href="#join">Skip to sign up</a>
-<header><div class="w"><a class="logo" href="#top">Initial<b>Command</b></a><nav aria-label="Main"><a class="hide-sm" href="#how">How it works</a><a class="hide-sm" href="#scenarios">Scenarios</a><a class="hide-sm" href="#pricing">Pricing</a><a class="hide-sm" href="#faq">Questions</a><a class="cta sm hide-sm" href="#join" data-umami-event="join-click" data-umami-event-where="header">Join the free beta</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#top">Initial<b>Command</b></a><nav aria-label="Main"><a class="hide-sm" href="#how">How it works</a><a class="hide-sm" href="#scenarios">Scenarios</a><a class="hide-sm" href="#pricing">Pricing</a><a class="hide-sm" href="#faq">Questions</a></nav></div></header>
 
 <main id="top">
 <section class="hero"><div class="w"><div>
@@ -192,11 +190,11 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 <div class="facts"><span>Radio report, size-up, orders, debrief</span><span>Learn and Test modes</span><span>Works on your phone</span></div>
 </div>
 <div><div class="phone" role="button" tabindex="0" data-k="electric-vehicle-fire" data-n="Electric vehicle fire" data-umami-event="tile-open" data-umami-event-scenario="Hero phone video" data-src="loops/electric-vehicle-fire-portrait.mp4" aria-label="The app run screen for an electric vehicle fire: the scene fills the phone, with the address and the run timer. Tap to watch it larger."><div class="scene" data-loop="loops/electric-vehicle-fire-portrait.mp4"></div><div class="hud"><b>1840 Ridgemont Dr</b><span class="tmw"><span class="hl" id="hudL">Study</span><i id="hudT">0:30</i></span></div></div><button type="button" class="hear" id="hearD" hidden data-umami-event="hear-dispatch"><span id="hearI" aria-hidden="true">▶</span><span id="hearT">Hear the dispatch</span></button><audio id="dispA" preload="none" src="assets/audio/ev-cue1-dispatch.mp3"></audio><div class="disp" role="note" aria-label="Dispatch: Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle."><span class="dlab">Dispatch</span><span id="dispT"></span><span class="cur" aria-hidden="true"></span></div>
-<p style="margin:14px 0 0;font-size:16px"><a href="demo/" style="color:#FF8A5C;font-weight:600" data-umami-event="preview-click" data-umami-event-where="hero">Preview the screens →</a></p></div>
+<p style="margin:18px 0 0"><a class="cta" href="demo/" data-umami-event="preview-click" data-umami-event-where="hero">Preview the screens →</a></p></div>
 </div></section>
 
 
-<section class="by" aria-label="About the builder"><div class="w"><img src="assets/marcel.jpg" alt="Marcel Cafferata" width="96" height="96"><div><p class="who">Built by Marcel Cafferata, California fire engineer</p><p class="q">I've spent 25 years in the fire service. I built Initial Command so you can practice running the first minutes of an incident out loud, before the real call.</p></div></div></section>
+<section class="by" aria-label="About the builder"><div class="w"><img src="assets/marcel.jpg" alt="Marcel Cafferata" width="96" height="96"><div><p class="who">Built by Marcel Cafferata, California fire engineer</p><p class="q">I've spent 25 years in the fire service. I built Initial Command so you can practice running the whole incident out loud, from dispatch to your last order, before the real call.</p></div></div></section>
 <section id="how" class="dark"><div class="w sec">
 <h2>How a Test run works</h2>
 <ol class="steps">
@@ -215,19 +213,19 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 <div style="margin-top:32px"><h3>Static</h3><div class="scn" id="st"></div></div>
 <div style="margin-top:40px"><h3>Dynamic</h3><div class="scn" id="dy"></div></div>
 <div class="ask" id="askCardEngaged" role="region" aria-label="Join the beta list" hidden>
-<form class="jf" name="incidentaxis-early-list" method="POST" action="/" data-netlify="true" data-netlify-honeypot="bot-field" novalidate data-where="engaged"><input type="hidden" name="form-name" value="incidentaxis-early-list"><input type="hidden" name="source" value=""><input type="hidden" name="campaign" value=""><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Do not fill this out <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><p class="askh">Want the full run?</p><label class="sr" for="em4">Email address</label><input id="em4" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><button class="cta" type="submit" data-umami-event="join-click" data-umami-event-where="engaged-form">Join the beta list</button><div class="msg" role="status" aria-live="polite"></div><p class="askn">No card needed.</p><button type="button" class="askno" id="askDismissEngaged">Not now</button></form>
+<form class="jf" name="incidentaxis-early-list" method="POST" action="/" data-netlify="true" data-netlify-honeypot="bot-field" novalidate data-where="engaged"><input type="hidden" name="form-name" value="incidentaxis-early-list"><input type="hidden" name="source" value=""><input type="hidden" name="campaign" value=""><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Do not fill this out <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><p class="askh">Want the full run?</p><label class="sr" for="em4">Email address</label><input id="em4" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><button class="cta" type="submit" data-umami-event="join-click" data-umami-event-where="engaged-form">Join the free beta</button><div class="msg" role="status" aria-live="polite"></div><p class="askn">No card needed.</p><button type="button" class="askno" id="askDismissEngaged">Not now</button></form>
 </div>
 </div></section>
 
 <section id="pricing" style="background:#E7EBEF"><div class="w sec">
 <div class="eyebrow">Simple pricing for individuals</div>
 <h2 style="margin-top:10px">Two plans. Add credits any time.</h2>
-<p class="under" style="margin-top:12px"><b>Beta testers use Initial Command free during the beta.</b> These are the planned prices after launch. One credit is one minute in the simulator. The meter runs from the moment your scenario starts — the 30 seconds studying the scene included — until it ends. A run you start always finishes.</p>
+<p class="under" style="margin-top:12px"><b>Beta testers use Initial Command free during the beta.</b> These are the planned prices after launch. One credit is one minute in the simulator. The meter runs from the moment your scenario starts — the 30 seconds studying the scene included — until it ends. A run you start always finishes. Cancel any time.</p>
 <div class="plans">
-<div class="plan"><h3>Basic</h3><div class="price">$39<small> /MONTH</small></div><div style="color:var(--mut)">50 credits included</div><ul><li>About 20 Static Tests, or about 7 Dynamic Tests</li><li>Learn and Test modes</li><li>Add credits any time: 10 for $6, 25 for $15, 50 for $30</li><li>Cancel any time</li></ul><a class="cta" href="#join" data-umami-event="join-click" data-umami-event-where="pricing-basic">Join the free beta</a></div>
-<div class="plan hl"><span class="badge">For daily training</span><h3>Daily</h3><div class="price">$99<small> /MONTH</small></div><div style="color:var(--mut)">700 credits included</div><ul><li>4 Static and 2 Dynamic Tests every day</li><li>Learn and Test modes</li><li>Add credits any time: 10 for $6, 25 for $15, 50 for $30</li><li>Cancel any time</li></ul><a class="cta" href="#join" data-umami-event="join-click" data-umami-event-where="pricing-daily">Join the free beta</a></div>
+<div class="plan"><h3>Basic</h3><div class="price">$39<small> /MONTH</small></div><div style="color:var(--mut)">50 credits included</div><ul><li>About 20 Static Tests, or about 7 Dynamic Tests</li></ul><a class="cta" href="#join" data-umami-event="join-click" data-umami-event-where="pricing-basic">Join the free beta</a></div>
+<div class="plan hl"><span class="badge">For daily training</span><h3>Daily</h3><div class="price">$99<small> /MONTH</small></div><div style="color:var(--mut)">700 credits included</div><ul><li>4 Static and 2 Dynamic Tests every day</li></ul><a class="cta" href="#join" data-umami-event="join-click" data-umami-event-where="pricing-daily">Join the free beta</a></div>
 </div>
-<p class="under">Each account works on up to 2 devices, one session at a time, and signs in with an emailed code, so there is no password to share. Prices shown are the planned launch prices.</p>
+<p class="under">Each account works on up to 2 devices, one session at a time, and signs in with an emailed code, so there is no password to share.</p>
 </div></section>
 
 <section class="deptstrip" aria-label="For departments"><div class="w"><div><div class="eyebrow" style="color:var(--em2)">For departments</div><h3 style="margin-top:8px">Bring Initial Command to your department</h3><p>We're lining up the first department pilots now. Your firefighters train on the same scenarios, matched to your department's own response profile — built from your guidelines and confirmed by your training officer before anyone trains on it.</p></div><a class="cta" href="mailto:marcel@firefighteradvocate.com?subject=Initial%20Command%20department%20pilot">Ask about a department pilot</a></div></section>
@@ -253,15 +251,19 @@ var ST=[['Electric vehicle fire','electric-vehicle-fire','First-arriving size-up
 function cards(a,t){return a.map(function(x){var s=x[0],k=x[1];return '<div class="sc"><div class="ph" role="button" tabindex="0" aria-label="Watch the '+s.toLowerCase()+' preview" data-k="'+k+'" data-n="'+s+'" data-umami-event="tile-open" data-umami-event-scenario="'+s+'" data-loop="loops/'+k+'-loop.mp4"><span class="sim">Simulation</span><img src="assets/posters/'+k+'.jpg" alt="Preview of the '+s.toLowerCase()+' scenario" loading="lazy"></div><b>'+s+'</b><span class="kind">'+t+'</span><span class="capt">'+x[2]+'</span></div>'}).join('')}
 $('st').innerHTML=cards(ST,'Static');$('dy').innerHTML=cards(DY,'Dynamic');
 
-var FAQ=[['Are these real incidents or real places?','No. All scenarios are fictional simulations. See the note under the scenarios.'],['Does it replace department training or certification?','No. Initial Command is a practice tool. It does not replace department training or certification.'],['Is it connected to a fire agency?','No. Initial Command is not affiliated with any fire agency.'],['What is the difference between Learn and Test?','Learn plays a model size-up you can compare with your own. Test has you command the scene and checks your orders against a grading rubric.'],['What is a credit?','One credit is one minute in the simulator, counted from the moment your scenario starts — the 30 seconds studying the scene included — until it ends. A Static test (30 seconds studying the scene, then 2 minutes in command) uses 2.5 credits; a Dynamic test (30 seconds studying, then up to 6 minutes in command) uses up to 6.5 credits. A shorter run uses fewer credits, and a run you have started always finishes. Extra credits are $0.60 each, sold in packs of 10 ($6), 25 ($15) or 50 ($30).'],['Can I share my account?','Each account works on up to 2 devices, one session at a time, and signs in with an emailed code. Sharing a login also uses up credits quickly, so it is not worth it.'],['Can I see my score somewhere else?','Only you see your results.']];
+var FAQ=[['Are these real incidents or real places?','No. All scenarios are fictional simulations. See the note under the scenarios.'],['Does it replace department training or certification?','No. Initial Command is a practice tool.'],['Is it connected to a fire agency?','No. Initial Command is an independent product, built by a firefighter.'],['What is the difference between Learn and Test?','Learn plays a model size-up you can compare with your own. Test has you command the scene and checks your orders against a grading rubric.'],['What is a credit?','One credit is one minute in the simulator, counted from the moment your scenario starts — the 30 seconds studying the scene included — until it ends. A Static test (30 seconds studying the scene, then 2 minutes in command) uses 2.5 credits; a Dynamic test (30 seconds studying, then up to 6 minutes in command) uses up to 6.5 credits. A shorter run uses fewer credits, and a run you have started always finishes. Extra credits are $0.60 each, sold in packs of 10 ($6), 25 ($15) or 50 ($30).'],['Can I share my account?','Each account works on up to 2 devices, one session at a time, and signs in with an emailed code. Sharing a login also uses up credits quickly, so it is not worth it.'],['Can I see my score somewhere else?','Only you see your results.']];
 $('faqs').innerHTML=FAQ.map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>'}).join('');
 
 /* Preview loops: when a file exists at loops/<scenario>-loop.mp4 it plays muted on scroll into view. Missing files leave the still in place. */
 (function(){
  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(still||!('IntersectionObserver' in window))return;
- var io=new IntersectionObserver(function(es){es.forEach(function(en){var box=en.target,v=box._v;
-  if(en.isIntersecting){if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){box.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){})});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}else if(v.parentNode){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
-  else if(v&&v.parentNode){v.pause()}})},{threshold:.35});
+ var conn=navigator.connection;if(conn&&(conn.saveData||/^(slow-)?2g$/.test(conn.effectiveType||'')))return;
+ var MAXP=3,playing=0;
+ function start(box){var v=box._v;
+  if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){if(!v.parentNode)box.appendChild(v);if(playing<MAXP){var p=v.play();if(p&&p.catch)p.catch(function(){})}});v.addEventListener('play',function(){playing++});v.addEventListener('pause',function(){if(playing>0)playing--});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}
+  else if(v.parentNode&&v.paused&&playing<MAXP){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
+ function stop(box){var v=box._v;if(!v)return;if(v.parentNode){v.pause();v.remove()}v.removeAttribute('src');if(v.load)v.load();box._v=null}
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)start(en.target);else stop(en.target)})},{threshold:.35});
  document.querySelectorAll('[data-loop]').forEach(function(b){io.observe(b)});
 })();
 var joined=false;try{joined=localStorage.getItem('ia_joined')==='1'}catch(e){}
@@ -272,8 +274,6 @@ var rf='';if(!s&&document.referrer){try{var rh=new URL(document.referrer).hostna
 try{if(s)sessionStorage.setItem('ia_src',s);if(c)sessionStorage.setItem('ia_cmp',c);if(!s&&rf&&!sessionStorage.getItem('ia_src'))sessionStorage.setItem('ia_src',rf);s=s||sessionStorage.getItem('ia_src')||rf;c=c||sessionStorage.getItem('ia_cmp')||''}catch(e){s=s||rf}
 SRC=s||'direct';CMP=c}catch(e){}
 document.querySelectorAll('input[name=source]').forEach(function(i){i.value=SRC});document.querySelectorAll('input[name=campaign]').forEach(function(i){i.value=CMP});
-var sk=document.querySelector('.sticky'),forms=[].slice.call(document.querySelectorAll('form.jf')),vis={};function upd(){if(!sk)return;var past=window.scrollY>window.innerHeight*.9,on=Object.keys(vis).some(function(k){return vis[k]});sk.style.display=(past&&!on&&!joined)?'':'none'}
-if(sk){sk.style.display='none';if('IntersectionObserver'in window){var fo=new IntersectionObserver(function(en){en.forEach(function(x){vis[x.target.dataset.where]=x.isIntersecting});upd()});forms.forEach(function(f){fo.observe(f)})}window.addEventListener('scroll',upd,{passive:true});upd()}
 var BAD='That didn\'t go through — check the email address and try again.',DOWN='That didn\'t go through — please try again in a minute, or email marcel@firefighteradvocate.com.';
 document.querySelectorAll('form.jf').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var inp=f.querySelector('input[type=email]'),m=f.querySelector('.msg'),btn=f.querySelector('button');
 if(btn.disabled)return;
