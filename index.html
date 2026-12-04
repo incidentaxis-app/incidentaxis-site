@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="assets/posters/electric-vehicle-fire-portrait.jpg" fetchpriority="high">
 <style>
 :root{--ink:#0B1218;--ink2:#131D26;--paper:#F2F4F6;--card:#fff;--line:#D6DCE2;--mut:#4A5B6D;--em:#C2410C;--em2:#FF8A5F;--steel:#4A5B6D;--ok:#2F7D5B;--d:'Barlow Condensed','Arial Narrow',sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}section{scroll-margin-top:72px}
@@ -98,7 +99,29 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 .sim{font-size:13px!important}.tag{font-size:13px}.badge{font-size:13px!important}.live{font-size:14px!important}summary{min-height:44px}
 .ok{position:relative}.ok p{margin:0 0 14px;padding-right:36px}.okx{position:absolute;top:6px;right:6px;width:44px;height:44px;background:transparent;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;border-radius:4px}.oks{min-height:44px;background:#fff;color:var(--ink)}.oks:hover{background:var(--em2);color:var(--ink)}
 .disp{margin-top:16px;font-size:14.5px;color:#44403C;min-height:22px;text-align:left}.dlab{color:var(--em);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;margin-right:10px}.disp .cur{display:inline-block;width:8px;height:15px;margin-left:2px;background:var(--em);vertical-align:-2px;animation:blk 1.05s steps(1) infinite}@keyframes blk{50%{opacity:0}}
-.hear{display:flex;margin:14px auto 0;min-height:48px;padding:0 20px;align-items:center;gap:10px;background:var(--ink);color:#fff;border:0;border-radius:99px;font:600 16px var(--s);cursor:pointer}.hear[hidden]{display:none}.hear:hover{background:var(--em)}
+.dbr{background:#fff;border:1px solid var(--line);border-radius:18px;max-width:460px;margin:28px auto 0;padding:22px 20px 18px;text-align:left;box-shadow:0 10px 30px rgba(11,18,24,.08)}
+.dbr h3{margin:0;font:600 24px var(--d);letter-spacing:.02em;text-transform:uppercase}
+.dbr .ex{color:var(--mut);font-size:13.5px;margin:2px 0 0}
+.dbr-ring{width:96px;height:96px;border-radius:50%;margin:18px auto 4px;background:conic-gradient(var(--em) 71%,#E4E9EE 71%);display:flex;align-items:center;justify-content:center}
+.dbr-ring>div{background:#fff;width:76px;height:76px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dbr-ring b{font:700 30px var(--d);line-height:1}
+.dbr-ring span{font-size:11px;color:var(--mut)}
+.dbr-focus{background:var(--paper);border-radius:10px;padding:12px 16px;margin:14px 0 6px}
+.dbr-focus b{font-size:14.5px}
+.dbr-focus ol{margin:6px 0 2px;padding-left:20px;font-size:14.5px}
+.dbr-fb{border-top:1px solid var(--line);padding:12px 0 4px}
+.dbr-fh{display:flex;justify-content:space-between;align-items:baseline}
+.dbr-fh span{font-weight:600;font-size:15.5px}
+.dbr-fh em{font:700 20px var(--d);font-style:normal;color:var(--em)}
+.dbr-m{height:6px;background:#E4E9EE;border-radius:3px;margin:7px 0 9px}
+.dbr-m b{display:block;height:6px;background:var(--em);border-radius:3px}
+.dbr-fb p{margin:5px 0;font-size:14px;color:#22303D}
+.dbr-fb p.try{color:var(--mut)}
+.dbr-tl{border-top:1px solid var(--line);margin-top:10px;padding-top:12px;font-size:14px}
+.dbr-tl h4{margin:0 0 8px;font-size:14.5px}
+.dbr-tl div{display:flex;gap:12px;margin:4px 0}
+.dbr-tl b{font-family:var(--m);font-weight:500;min-width:38px}
+.hear{display:flex;margin:16px auto 0;min-height:56px;padding:0 30px;align-items:center;gap:10px;background:var(--em);color:#fff;border:0;border-radius:99px;font:600 17.5px var(--s);cursor:pointer;box-shadow:0 6px 18px rgba(194,65,12,.35)}.hear[hidden]{display:none}.hear:hover{background:var(--em)}
 
 .ask{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;text-align:left}
 .ask[hidden]{display:none}
@@ -208,6 +231,21 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 <div class="modes"><div class="mode"><h3>Learn mode</h3><p>Starts with the dispatch, with no study timer. Watch and listen to a model size-up for the scene, then compare it with your own.</p></div><div class="mode"><h3>Test mode</h3><p>Command the scene yourself. Your orders are checked against a grading rubric.</p></div></div>
 </div></section>
 
+<section id="debrief"><div class="w sec" style="text-align:center">
+<div class="eyebrow">The debrief</div>
+<h2 style="margin-top:10px">The debrief, up close</h2>
+<p class="under" style="margin:12px auto 0;max-width:560px">The screen a Test run ends with — the demo's own example, for the electric vehicle fire.</p>
+<div class="dbr">
+<h3>Electric vehicle fire</h3>
+<p class="ex">Example result with sample feedback.</p>
+<div class="dbr-ring"><div><b>71</b><span>out of 100</span></div></div>
+<div class="dbr-focus"><b>Focus next time</b><ol><li>Say the battery hazard in your size-up.</li><li>Request a water supply right after your first order.</li><li>Give a progress report after each major order.</li></ol></div>
+<div class="dbr-fb"><div class="dbr-fh"><span>Size-up</span><em>72</em></div><div class="dbr-m"><b style="width:72%"></b></div><p><b>Did well:</b> Gave the type of fire, that a vehicle was involved, and that fire was showing.</p><p><b>Work on:</b> Did not state the hazard: an electric vehicle battery can reignite and needs a large, continuous water supply.</p><p class="try"><b>Try this:</b> Say the hazard out loud in your first report.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Strategy and tactics</span><em>58</em></div><div class="dbr-m"><b style="width:58%"></b></div><p><b>Did well:</b> Chose a defensive position and kept crews out of the line of the vehicle.</p><p><b>Work on:</b> Did not set a water supply early. The battery needed far more than first planned.</p><p class="try"><b>Try this:</b> Ask for a water supply right after your first order.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Life, property, environment</span><em>84</em></div><div class="dbr-m"><b style="width:84%"></b></div><p><b>Did well:</b> Confirmed no one was inside and protected the exposure next to the vehicle.</p><p><b>Work on:</b> Did not mention runoff from the fire water.</p><p class="try"><b>Try this:</b> Name all three: life, property, environment.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Fireground priorities</span><em>63</em></div><div class="dbr-m"><b style="width:63%"></b></div><p><b>Did well:</b> Put life safety first.</p><p><b>Work on:</b> Called for more help late, after the incident had already started to worsen.</p><p class="try"><b>Try this:</b> Call for the next alarm as soon as the fire outgrows your first units.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Radio communication</span><em>77</em></div><div class="dbr-m"><b style="width:77%"></b></div><p><b>Did well:</b> Clear, short radio reports.</p><p><b>Work on:</b> Gave no progress report after the first order.</p><p class="try"><b>Try this:</b> Report progress after every major order.</p></div>
+<div class="dbr-tl"><h4>Your run, moment by moment</h4><div><b>0:12</b><span>Size-up given</span></div><div><b>0:41</b><span>First order: attack the fire</span></div><div><b>1:30</b><span>Water supply requested</span></div><div><b>2:05</b><span>Incident worsened. More help called</span></div><div><b>3:20</b><span>Incident under control</span></div></div>
+</div>
+</div></section>
+
+
 <section id="scenarios"><div class="w sec">
 <h2>Twelve scenarios planned for the first release</h2>
 <p class="under" style="margin-top:12px">Static scenarios hold one scene. Dynamic scenarios change as you give orders.</p>
@@ -259,9 +297,13 @@ $('faqs').innerHTML=FAQ.map(function(f){return '<details><summary>'+f[0]+'</summ
 /* Preview loops: when a file exists at loops/<scenario>-loop.mp4 it plays muted on scroll into view. Missing files leave the still in place. */
 (function(){
  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(still||!('IntersectionObserver' in window))return;
+ var ric=window.requestIdleCallback?function(f){return window.requestIdleCallback(f,{timeout:1500})}:function(f){return setTimeout(f,250)};
+ var cic=window.cancelIdleCallback?function(id){window.cancelIdleCallback(id)}:function(id){clearTimeout(id)};
+ function go(box){var v=box._v;
+  if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){box.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){})});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}else if(v.parentNode){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
  var io=new IntersectionObserver(function(es){es.forEach(function(en){var box=en.target,v=box._v;
-  if(en.isIntersecting){if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){box.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){})});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}else if(v.parentNode){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
-  else if(v&&v.parentNode){v.pause()}})},{threshold:.35});
+  if(en.isIntersecting){if(box._ih==null)box._ih=ric(function(){box._ih=null;go(box)})}
+  else{if(box._ih!=null){cic(box._ih);box._ih=null}if(v&&v.parentNode){v.pause()}}})},{threshold:.35});
  document.querySelectorAll('[data-loop]').forEach(function(b){io.observe(b)});
 })();
 var joined=false;try{joined=localStorage.getItem('ia_joined')==='1'}catch(e){}
