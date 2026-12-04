@@ -2,6 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0B1218">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <meta property="og:type" content="website"><meta property="og:title" content="Initial Command: practice incident command out loud"><meta property="og:description" content="Hear the dispatch, size up the scene, give your orders out loud. Free beta access for early testers."><meta property="og:image" content="https://initialcommand.com/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://initialcommand.com/assets/og.jpg">
 <title>Initial Command: practice incident command out loud</title>
 <meta name="description" content="Practice incident command out loud. Study the scene, hear the dispatch, give your orders, and see how the incident answers.">
@@ -11,12 +14,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="assets/posters/electric-vehicle-fire-portrait.jpg" fetchpriority="high">
 <style>
 :root{--ink:#0B1218;--ink2:#131D26;--paper:#F2F4F6;--card:#fff;--line:#D6DCE2;--mut:#4A5B6D;--em:#C2410C;--em2:#FF8A5F;--steel:#4A5B6D;--ok:#2F7D5B;--d:'Barlow Condensed','Arial Narrow',sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}section{scroll-margin-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--s);padding-bottom:env(safe-area-inset-bottom,0px)}
 a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1F5FA8;outline-offset:3px}
+.dark :focus-visible,.deptstrip :focus-visible,footer :focus-visible{outline-color:#FF8A5C}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:12px 18px;z-index:99}.skip:focus{left:8px}
 .sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .w{max-width:1160px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px)) 0 max(24px,env(safe-area-inset-right,0px))}
@@ -98,7 +103,29 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 .sim{font-size:13px!important}.tag{font-size:13px}.badge{font-size:13px!important}.live{font-size:14px!important}summary{min-height:44px}
 .ok{position:relative}.ok p{margin:0 0 14px;padding-right:36px}.okx{position:absolute;top:6px;right:6px;width:44px;height:44px;background:transparent;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;border-radius:4px}.oks{min-height:44px;background:#fff;color:var(--ink)}.oks:hover{background:var(--em2);color:var(--ink)}
 .disp{margin-top:16px;font-size:14.5px;color:#44403C;min-height:22px;text-align:left}.dlab{color:var(--em);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;margin-right:10px}.disp .cur{display:inline-block;width:8px;height:15px;margin-left:2px;background:var(--em);vertical-align:-2px;animation:blk 1.05s steps(1) infinite}@keyframes blk{50%{opacity:0}}
-.hear{display:flex;margin:14px auto 0;min-height:48px;padding:0 20px;align-items:center;gap:10px;background:var(--ink);color:#fff;border:0;border-radius:99px;font:600 16px var(--s);cursor:pointer}.hear[hidden]{display:none}.hear:hover{background:var(--em)}
+.dbr{background:#fff;border:1px solid var(--line);border-radius:18px;max-width:460px;margin:28px auto 0;padding:22px 20px 18px;text-align:left;box-shadow:0 10px 30px rgba(11,18,24,.08)}
+.dbr h3{margin:0;font:600 24px var(--d);letter-spacing:.02em;text-transform:uppercase}
+.dbr .ex{color:var(--mut);font-size:13.5px;margin:2px 0 0}
+.dbr-ring{width:96px;height:96px;border-radius:50%;margin:18px auto 4px;background:conic-gradient(var(--em) 71%,#E4E9EE 71%);display:flex;align-items:center;justify-content:center}
+.dbr-ring>div{background:#fff;width:76px;height:76px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dbr-ring b{font:700 30px var(--d);line-height:1}
+.dbr-ring span{font-size:11px;color:var(--mut)}
+.dbr-focus{background:var(--paper);border-radius:10px;padding:12px 16px;margin:14px 0 6px}
+.dbr-focus b{font-size:14.5px}
+.dbr-focus ol{margin:6px 0 2px;padding-left:20px;font-size:14.5px}
+.dbr-fb{border-top:1px solid var(--line);padding:12px 0 4px}
+.dbr-fh{display:flex;justify-content:space-between;align-items:baseline}
+.dbr-fh span{font-weight:600;font-size:15.5px}
+.dbr-fh em{font:700 20px var(--d);font-style:normal;color:var(--em)}
+.dbr-m{height:6px;background:#E4E9EE;border-radius:3px;margin:7px 0 9px}
+.dbr-m b{display:block;height:6px;background:var(--em);border-radius:3px}
+.dbr-fb p{margin:5px 0;font-size:14px;color:#22303D}
+.dbr-fb p.try{color:var(--mut)}
+.dbr-tl{border-top:1px solid var(--line);margin-top:10px;padding-top:12px;font-size:14px}
+.dbr-tl h4{margin:0 0 8px;font-size:14.5px}
+.dbr-tl div{display:flex;gap:12px;margin:4px 0}
+.dbr-tl b{font-family:var(--m);font-weight:500;min-width:38px}
+.hear{display:flex;margin:16px auto 0;min-height:56px;padding:0 30px;align-items:center;gap:10px;background:var(--em);color:#fff;border:0;border-radius:99px;font:600 17.5px var(--s);cursor:pointer;box-shadow:0 6px 18px rgba(194,65,12,.35)}.hear[hidden]{display:none}.hear:hover{background:var(--em)}
 
 .ask{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;text-align:left}
 .ask[hidden]{display:none}
@@ -191,7 +218,7 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 <p class="lead">Practice incident command out loud. Get scored feedback after every run.</p>
 <div class="facts"><span>Radio report, size-up, orders, debrief</span><span>Learn and Test modes</span><span>Works on your phone</span></div>
 </div>
-<div><div class="phone" role="button" tabindex="0" data-k="electric-vehicle-fire" data-n="Electric vehicle fire" data-umami-event="tile-open" data-umami-event-scenario="Hero phone video" data-src="loops/electric-vehicle-fire-portrait.mp4" aria-label="The app run screen for an electric vehicle fire: the scene fills the phone, with the address and the run timer. Tap to watch it larger."><div class="scene" data-loop="loops/electric-vehicle-fire-portrait.mp4"></div><div class="hud"><b>1840 Ridgemont Dr</b><span class="tmw"><span class="hl" id="hudL">Study</span><i id="hudT">0:30</i></span></div></div><button type="button" class="hear" id="hearD" hidden data-umami-event="hear-dispatch"><span id="hearI" aria-hidden="true">▶</span><span id="hearT">Hear the dispatch</span></button><audio id="dispA" preload="none" src="assets/audio/ev-cue1-dispatch.mp3"></audio><div class="disp" role="note" aria-label="Dispatch: Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle."><span class="dlab">Dispatch</span><span id="dispT"></span><span class="cur" aria-hidden="true"></span></div>
+<div><div class="phone" role="button" tabindex="0" data-k="electric-vehicle-fire" data-n="Electric vehicle fire" data-umami-event="tile-open" data-umami-event-scenario="Hero phone video" data-src="loops/electric-vehicle-fire-portrait.mp4" aria-label="The app run screen for an electric vehicle fire: the scene fills the phone, with the address and the run timer. Tap to watch it larger."><div class="scene" data-loop="loops/electric-vehicle-fire-portrait.mp4"></div><div class="hud"><b>1840 Ridgemont Dr</b><span class="tmw"><span class="hl" id="hudL">Study</span><i id="hudT">0:30</i></span></div></div><button type="button" class="hear" id="hearD" hidden data-umami-event="hear-dispatch"><span id="hearI" aria-hidden="true">▶</span><span id="hearT">Hear the dispatch</span></button><audio id="dispA" preload="none" src="assets/audio/ev-cue1-dispatch.mp3"></audio><div class="disp" role="note" aria-label="Dispatch: Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle."><span class="dlab">Dispatch</span><span id="dispT">Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle.</span><span class="cur" aria-hidden="true"></span></div>
 <p style="margin:18px 0 0"><a class="cta" href="demo/" data-umami-event="preview-click" data-umami-event-where="hero">Preview the screens →</a></p></div>
 </div></section>
 
@@ -207,6 +234,21 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 </ol>
 <div class="modes"><div class="mode"><h3>Learn mode</h3><p>Starts with the dispatch, with no study timer. Watch and listen to a model size-up for the scene, then compare it with your own.</p></div><div class="mode"><h3>Test mode</h3><p>Command the scene yourself. Your orders are checked against a grading rubric.</p></div></div>
 </div></section>
+
+<section id="debrief"><div class="w sec" style="text-align:center">
+<div class="eyebrow">The debrief</div>
+<h2 style="margin-top:10px">The debrief, up close</h2>
+<p class="under" style="margin:12px auto 0;max-width:560px">The screen a Test run ends with — the demo's own example, for the electric vehicle fire.</p>
+<div class="dbr">
+<h3>Electric vehicle fire</h3>
+<p class="ex">Example result with sample feedback.</p>
+<div class="dbr-ring"><div><b>71</b><span>out of 100</span></div></div>
+<div class="dbr-focus"><b>Focus next time</b><ol><li>Say the battery hazard in your size-up.</li><li>Request a water supply right after your first order.</li><li>Give a progress report after each major order.</li></ol></div>
+<div class="dbr-fb"><div class="dbr-fh"><span>Size-up</span><em>72</em></div><div class="dbr-m"><b style="width:72%"></b></div><p><b>Did well:</b> Gave the type of fire, that a vehicle was involved, and that fire was showing.</p><p><b>Work on:</b> Did not state the hazard: an electric vehicle battery can reignite and needs a large, continuous water supply.</p><p class="try"><b>Try this:</b> Say the hazard out loud in your first report.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Strategy and tactics</span><em>58</em></div><div class="dbr-m"><b style="width:58%"></b></div><p><b>Did well:</b> Chose a defensive position and kept crews out of the line of the vehicle.</p><p><b>Work on:</b> Did not set a water supply early. The battery needed far more than first planned.</p><p class="try"><b>Try this:</b> Ask for a water supply right after your first order.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Life, property, environment</span><em>84</em></div><div class="dbr-m"><b style="width:84%"></b></div><p><b>Did well:</b> Confirmed no one was inside and protected the exposure next to the vehicle.</p><p><b>Work on:</b> Did not mention runoff from the fire water.</p><p class="try"><b>Try this:</b> Name all three: life, property, environment.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Fireground priorities</span><em>63</em></div><div class="dbr-m"><b style="width:63%"></b></div><p><b>Did well:</b> Put life safety first.</p><p><b>Work on:</b> Called for more help late, after the incident had already started to worsen.</p><p class="try"><b>Try this:</b> Call for the next alarm as soon as the fire outgrows your first units.</p></div><div class="dbr-fb"><div class="dbr-fh"><span>Radio communication</span><em>77</em></div><div class="dbr-m"><b style="width:77%"></b></div><p><b>Did well:</b> Clear, short radio reports.</p><p><b>Work on:</b> Gave no progress report after the first order.</p><p class="try"><b>Try this:</b> Report progress after every major order.</p></div>
+<div class="dbr-tl"><h4>Your run, moment by moment</h4><div><b>0:12</b><span>Size-up given</span></div><div><b>0:41</b><span>First order: attack the fire</span></div><div><b>1:30</b><span>Water supply requested</span></div><div><b>2:05</b><span>Incident worsened. More help called</span></div><div><b>3:20</b><span>Incident under control</span></div></div>
+</div>
+</div></section>
+
 
 <section id="scenarios"><div class="w sec">
 <h2>Twelve scenarios planned for the first release</h2>
@@ -259,9 +301,13 @@ $('faqs').innerHTML=FAQ.map(function(f){return '<details><summary>'+f[0]+'</summ
 /* Preview loops: when a file exists at loops/<scenario>-loop.mp4 it plays muted on scroll into view. Missing files leave the still in place. */
 (function(){
  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(still||!('IntersectionObserver' in window))return;
+ var ric=window.requestIdleCallback?function(f){return window.requestIdleCallback(f,{timeout:1500})}:function(f){return setTimeout(f,250)};
+ var cic=window.cancelIdleCallback?function(id){window.cancelIdleCallback(id)}:function(id){clearTimeout(id)};
+ function go(box){var v=box._v;
+  if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){box.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){})});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}else if(v.parentNode){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
  var io=new IntersectionObserver(function(es){es.forEach(function(en){var box=en.target,v=box._v;
-  if(en.isIntersecting){if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('aria-hidden','true');var img=box.querySelector('img');if(img)v.poster=img.src;v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';v.addEventListener('canplay',function(){box.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){})});v.addEventListener('error',function(){box._v=null;v.remove()});v.src=box.dataset.loop;box._v=v}else if(v.parentNode){var p2=v.play();if(p2&&p2.catch)p2.catch(function(){})}}
-  else if(v&&v.parentNode){v.pause()}})},{threshold:.35});
+  if(en.isIntersecting){if(box._ih==null)box._ih=ric(function(){box._ih=null;go(box)})}
+  else{if(box._ih!=null){cic(box._ih);box._ih=null}if(v&&v.parentNode){v.pause()}}})},{threshold:.35});
  document.querySelectorAll('[data-loop]').forEach(function(b){io.observe(b)});
 })();
 var joined=false;try{joined=localStorage.getItem('ia_joined')==='1'}catch(e){}
@@ -282,7 +328,7 @@ function fail(msg){if(gone)return;gone=true;clearTimeout(to);btn.textContent=old
 if(!ac){setTimeout(function(){fail(DOWN)},12000)}
 fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString(),signal:ac?ac.signal:undefined})
 .then(function(r){if(gone)return;if(!r.ok){m.setAttribute('data-status',r.status);throw r.status}gone=true;clearTimeout(to);m.textContent='';var d=document.createElement('div');d.className='ok';d.setAttribute('role','status');d.tabIndex=-1;
-var t=document.createElement('p');t.textContent='You\'re on the list — we\'ll email you when your access is ready. No card needed.';
+var t=document.createElement('p');t.textContent='You\'re on the list — we\'ll email you when your access is ready. No card needed. Check promotions or spam if you don\'t see it in a few minutes.';
 var x=document.createElement('button');x.type='button';x.className='okx';x.setAttribute('aria-label','Close and show the signup form again');x.innerHTML='&times;';
 var sh=document.createElement('button');sh.type='button';sh.className='cta oks';sh.textContent='Share with a firefighter';sh.setAttribute('data-umami-event','share-click');
 var U='https://initialcommand.com/',T='Practice incident command out loud. Free beta:';
@@ -313,14 +359,14 @@ if(window.umami&&umami.track)umami.track('signup-success',{where:f.dataset.where
  d.innerHTML='<div class="pvm"><button type="button" class="pvx" aria-label="Close preview">&times;</button></div><div class="pvb"><h3></h3><p>Simulation preview. Locations and names are fictionalized. The app is not open for sign-up yet.</p><button type="button" class="cta sm pvshare">Share this scenario</button></div>';
  document.body.appendChild(d);
  var m=d.querySelector('.pvm'),h=d.querySelector('h3'),v=null,ck='',cn='';
- function close(){if(v){v.pause();v.remove();v=null}var i=m.querySelector('img');if(i)i.remove();if(d.open)d.close()}
+ var histOn=false;function clean(){if(v){v.pause();v.remove();v=null}var i=m.querySelector('img');if(i)i.remove()}function close(){clean();if(d.open)d.close();else d.removeAttribute('open');if(histOn){histOn=false;try{history.back()}catch(e){}}}d.addEventListener('close',function(){clean();if(histOn){histOn=false;try{history.back()}catch(e){}}});window.addEventListener('popstate',function(){if(histOn){histOn=false;clean();if(d.open)d.close();else d.removeAttribute('open')}});
  function open(box){var k=box.dataset.k;ck=k;cn=box.dataset.n;h.textContent=box.dataset.n;
   var im=document.createElement('img');im.src='assets/posters/'+k+'.jpg';im.alt='';m.appendChild(im);
   v=document.createElement('video');v.controls=true;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.poster=im.src;
-  v.addEventListener('canplay',function(){var p=v.play();if(p&&p.catch)p.catch(function(){})});
+  v.addEventListener('canplay',function(){var ii=m.querySelector('img');if(ii)ii.remove();var p=v.play();if(p&&p.catch)p.catch(function(){})});
   v.addEventListener('error',function(){if(v){v.remove();v=null}});
   v.src=box.dataset.src||('loops/'+k+'-loop.mp4');m.insertBefore(v,m.firstChild);
-  if(d.showModal)d.showModal();else d.setAttribute('open','')}
+  if(d.showModal)d.showModal();else d.setAttribute('open','');if(!histOn){try{history.pushState({pv:1},'');histOn=true}catch(e){}}}
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-k]');if(b){open(b);return}
   if(e.target===d||e.target.closest('.pvx')){close();return}
   if(e.target.closest('.pvj')){close()}});
