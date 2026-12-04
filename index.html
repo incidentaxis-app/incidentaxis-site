@@ -2,6 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0B1218">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <meta property="og:type" content="website"><meta property="og:title" content="Initial Command: practice incident command out loud"><meta property="og:description" content="Hear the dispatch, size up the scene, give your orders out loud. Free beta access for early testers."><meta property="og:image" content="https://initialcommand.com/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://initialcommand.com/assets/og.jpg">
 <title>Initial Command: practice incident command out loud</title>
 <meta name="description" content="Practice incident command out loud. Study the scene, hear the dispatch, give your orders, and see how the incident answers.">
@@ -18,6 +21,7 @@
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--s);padding-bottom:env(safe-area-inset-bottom,0px)}
 a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1F5FA8;outline-offset:3px}
+.dark :focus-visible,.deptstrip :focus-visible,footer :focus-visible{outline-color:#FF8A5C}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:12px 18px;z-index:99}.skip:focus{left:8px}
 .sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .w{max-width:1160px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px)) 0 max(24px,env(safe-area-inset-right,0px))}
@@ -214,7 +218,7 @@ form.jf{align-items:stretch}.msg{flex-basis:100%;font-size:15px;color:#8A1C1C}.m
 <p class="lead">Practice incident command out loud. Get scored feedback after every run.</p>
 <div class="facts"><span>Radio report, size-up, orders, debrief</span><span>Learn and Test modes</span><span>Works on your phone</span></div>
 </div>
-<div><div class="phone" role="button" tabindex="0" data-k="electric-vehicle-fire" data-n="Electric vehicle fire" data-umami-event="tile-open" data-umami-event-scenario="Hero phone video" data-src="loops/electric-vehicle-fire-portrait.mp4" aria-label="The app run screen for an electric vehicle fire: the scene fills the phone, with the address and the run timer. Tap to watch it larger."><div class="scene" data-loop="loops/electric-vehicle-fire-portrait.mp4"></div><div class="hud"><b>1840 Ridgemont Dr</b><span class="tmw"><span class="hl" id="hudL">Study</span><i id="hudT">0:30</i></span></div></div><button type="button" class="hear" id="hearD" hidden data-umami-event="hear-dispatch"><span id="hearI" aria-hidden="true">▶</span><span id="hearT">Hear the dispatch</span></button><audio id="dispA" preload="none" src="assets/audio/ev-cue1-dispatch.mp3"></audio><div class="disp" role="note" aria-label="Dispatch: Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle."><span class="dlab">Dispatch</span><span id="dispT"></span><span class="cur" aria-hidden="true"></span></div>
+<div><div class="phone" role="button" tabindex="0" data-k="electric-vehicle-fire" data-n="Electric vehicle fire" data-umami-event="tile-open" data-umami-event-scenario="Hero phone video" data-src="loops/electric-vehicle-fire-portrait.mp4" aria-label="The app run screen for an electric vehicle fire: the scene fills the phone, with the address and the run timer. Tap to watch it larger."><div class="scene" data-loop="loops/electric-vehicle-fire-portrait.mp4"></div><div class="hud"><b>1840 Ridgemont Dr</b><span class="tmw"><span class="hl" id="hudL">Study</span><i id="hudT">0:30</i></span></div></div><button type="button" class="hear" id="hearD" hidden data-umami-event="hear-dispatch"><span id="hearI" aria-hidden="true">▶</span><span id="hearT">Hear the dispatch</span></button><audio id="dispA" preload="none" src="assets/audio/ev-cue1-dispatch.mp3"></audio><div class="disp" role="note" aria-label="Dispatch: Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle."><span class="dlab">Dispatch</span><span id="dispT">Engine 1, Engine 2, Engine 3, Engine 4, Engine 5, Truck 1, Battalion 1, Battalion 2 — respond to 1840 Ridgemont Drive, for a confirmed structure fire. Caller reports popping sounds and white vapor from beneath the vehicle.</span><span class="cur" aria-hidden="true"></span></div>
 <p style="margin:18px 0 0"><a class="cta" href="demo/" data-umami-event="preview-click" data-umami-event-where="hero">Preview the screens →</a></p></div>
 </div></section>
 
@@ -324,7 +328,7 @@ function fail(msg){if(gone)return;gone=true;clearTimeout(to);btn.textContent=old
 if(!ac){setTimeout(function(){fail(DOWN)},12000)}
 fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString(),signal:ac?ac.signal:undefined})
 .then(function(r){if(gone)return;if(!r.ok){m.setAttribute('data-status',r.status);throw r.status}gone=true;clearTimeout(to);m.textContent='';var d=document.createElement('div');d.className='ok';d.setAttribute('role','status');d.tabIndex=-1;
-var t=document.createElement('p');t.textContent='You\'re on the list — we\'ll email you when your access is ready. No card needed.';
+var t=document.createElement('p');t.textContent='You\'re on the list — we\'ll email you when your access is ready. No card needed. Check promotions or spam if you don\'t see it in a few minutes.';
 var x=document.createElement('button');x.type='button';x.className='okx';x.setAttribute('aria-label','Close and show the signup form again');x.innerHTML='&times;';
 var sh=document.createElement('button');sh.type='button';sh.className='cta oks';sh.textContent='Share with a firefighter';sh.setAttribute('data-umami-event','share-click');
 var U='https://initialcommand.com/',T='Practice incident command out loud. Free beta:';
@@ -355,14 +359,14 @@ if(window.umami&&umami.track)umami.track('signup-success',{where:f.dataset.where
  d.innerHTML='<div class="pvm"><button type="button" class="pvx" aria-label="Close preview">&times;</button></div><div class="pvb"><h3></h3><p>Simulation preview. Locations and names are fictionalized. The app is not open for sign-up yet.</p><button type="button" class="cta sm pvshare">Share this scenario</button></div>';
  document.body.appendChild(d);
  var m=d.querySelector('.pvm'),h=d.querySelector('h3'),v=null,ck='',cn='';
- function close(){if(v){v.pause();v.remove();v=null}var i=m.querySelector('img');if(i)i.remove();if(d.open)d.close()}
+ var histOn=false;function clean(){if(v){v.pause();v.remove();v=null}var i=m.querySelector('img');if(i)i.remove()}function close(){clean();if(d.open)d.close();else d.removeAttribute('open');if(histOn){histOn=false;try{history.back()}catch(e){}}}d.addEventListener('close',function(){clean();if(histOn){histOn=false;try{history.back()}catch(e){}}});window.addEventListener('popstate',function(){if(histOn){histOn=false;clean();if(d.open)d.close();else d.removeAttribute('open')}});
  function open(box){var k=box.dataset.k;ck=k;cn=box.dataset.n;h.textContent=box.dataset.n;
   var im=document.createElement('img');im.src='assets/posters/'+k+'.jpg';im.alt='';m.appendChild(im);
   v=document.createElement('video');v.controls=true;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.poster=im.src;
   v.addEventListener('canplay',function(){var p=v.play();if(p&&p.catch)p.catch(function(){})});
   v.addEventListener('error',function(){if(v){v.remove();v=null}});
   v.src=box.dataset.src||('loops/'+k+'-loop.mp4');m.insertBefore(v,m.firstChild);
-  if(d.showModal)d.showModal();else d.setAttribute('open','')}
+  if(d.showModal)d.showModal();else d.setAttribute('open','');if(!histOn){try{history.pushState({pv:1},'');histOn=true}catch(e){}}}
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-k]');if(b){open(b);return}
   if(e.target===d||e.target.closest('.pvx')){close();return}
   if(e.target.closest('.pvj')){close()}});
