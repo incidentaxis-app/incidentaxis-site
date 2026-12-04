@@ -363,7 +363,7 @@ if(window.umami&&umami.track)umami.track('signup-success',{where:f.dataset.where
  function open(box){var k=box.dataset.k;ck=k;cn=box.dataset.n;h.textContent=box.dataset.n;
   var im=document.createElement('img');im.src='assets/posters/'+k+'.jpg';im.alt='';m.appendChild(im);
   v=document.createElement('video');v.controls=true;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.poster=im.src;
-  v.addEventListener('canplay',function(){var p=v.play();if(p&&p.catch)p.catch(function(){})});
+  v.addEventListener('canplay',function(){var ii=m.querySelector('img');if(ii)ii.remove();var p=v.play();if(p&&p.catch)p.catch(function(){})});
   v.addEventListener('error',function(){if(v){v.remove();v=null}});
   v.src=box.dataset.src||('loops/'+k+'-loop.mp4');m.insertBefore(v,m.firstChild);
   if(d.showModal)d.showModal();else d.setAttribute('open','');if(!histOn){try{history.pushState({pv:1},'');histOn=true}catch(e){}}}
