@@ -1,5 +1,6 @@
 // Size budgets for the landing page. Run from the repo root: node scripts/check-budgets.mjs
 // Exit 1 when any budget is exceeded. Budgets exist so page weight never grows silently.
+// Budgets last reviewed 2026-12-03.
 import { statSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
