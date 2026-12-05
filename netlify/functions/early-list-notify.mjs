@@ -2,15 +2,15 @@
 //
 // Triggered by the outgoing webhook on the "incidentaxis-early-list" form
 // (event: submission_created). On each real signup it sends, via Resend,
-// from marcel@firefighteradvocate.com:
+// from marcel@initialcommand.com:
 //   1. a welcome email to the person who signed up
 //   2. an alert email to Marcel
 //
 // Requires the RESEND_API_KEY environment variable on the site.
-// The firefighteradvocate.com domain is verified in Resend (sending enabled).
+// The initialcommand.com domain is verified in Resend (sending enabled).
 
-const FROM = "Marcel Cafferata <marcel@firefighteradvocate.com>";
-const ALERT_TO = "marcel@firefighteradvocate.com";
+const FROM = "Marcel Cafferata <marcel@initialcommand.com>";
+const ALERT_TO = "marcel@initialcommand.com";
 const FORM_ID = "6af87d7ce74cf2fd82d31f9e";
 const FORM_NAME = "incidentaxis-early-list";
 
